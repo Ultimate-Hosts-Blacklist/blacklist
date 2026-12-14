@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 1,
-    "end_datetime": "2026-12-13T16:28:45.898869",
-    "end_epoch": 1797179325.898869,
+    "end_datetime": "2026-12-14T18:03:46.965697",
+    "end_epoch": 1797271426.965697,
     "name": "blacklist",
     "previous_end_datetime": "2026-12-13T16:28:45.898869",
     "previous_end_epoch": 1797179325.898869,
