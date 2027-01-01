@@ -1,17 +1,17 @@
 {
     "currently_under_test": false,
     "days_until_next_test": 1,
-    "end_datetime": "2026-12-31T11:25:14.795268",
-    "end_epoch": 1798716314.795268,
+    "end_datetime": "2027-01-01T11:37:35.891554",
+    "end_epoch": 1798803455.891554,
     "name": "blacklist",
-    "previous_end_datetime": "2026-12-30T11:05:41.587699",
-    "previous_end_epoch": 1798628741.587699,
-    "previous_start_datetime": "2026-12-30T10:57:00.511187",
-    "previous_start_epoch": 1798628220.511187,
+    "previous_end_datetime": "2026-12-31T11:25:14.795268",
+    "previous_end_epoch": 1798716314.795268,
+    "previous_start_datetime": "2026-12-31T11:17:07.478192",
+    "previous_start_epoch": 1798715827.478192,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "",
-    "start_datetime": "2026-12-31T11:17:07.478192",
-    "start_epoch": 1798715827.478192
+    "start_datetime": "2027-01-01T11:27:29.919680",
+    "start_epoch": 1798802849.91968
 }
